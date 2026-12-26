@@ -1,2 +1,22 @@
-# buyer-gate
-AEONOMY Buyer Gate: standalone MIT-licensed synthetic local evidence-checking prototype.
+# Buyer Gate — AEONOMY
+
+A small, standalone MIT-licensed Python prototype for checking a buyer-pinned local policy against synthetic deliverable evidence. The policy supports file existence, JSON pointer equality and text containment checks. A local pass is not independent acceptance.
+
+## Run the fictional example
+
+Python 3; no third-party dependencies. Use only trusted local sample files and a new output filename.
+
+```sh
+python3 -B buyer-gate/check.py examples/buyer-gate/policy.json --policy-sha256 c5975a5a7d21fc9cfa78412e43452abd8c8c5012c2c36bdd996843a0569d675b --root examples/buyer-gate --json-out buyer-gate-report.json
+python3 -B -m unittest discover -s tests -p 'test_buyer_gate.py' -v
+```
+
+The bundled digest is for the fictional example only. Fresh isolated package check on 2026-12-26: 3/3 example checks and 18/18 unit tests passed. No live agent, customer, payment, network or production integration was tested.
+
+## Limitations
+
+This is an experimental local comparison tool, not a production security or payment approval system. Buyer identity, authority, agent execution, source freshness, independent provenance and payment verification remain explicitly false. Do not use untrusted files or infer real approval from a passing report.
+
+## Source and license
+
+Five files are unchanged from the [public source commit](https://github.com/aymanaseriai-cell/agent-economy-os-2047/tree/9fea44ad5b3a213a2a3f0ee1de688e2411d3cf0f). See SOURCE-MANIFEST.json for exact Git blob identifiers. The original MIT license is retained. This standalone snapshot has no private project history or live services.

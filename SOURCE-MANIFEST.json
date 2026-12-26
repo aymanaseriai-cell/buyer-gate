@@ -1,0 +1,32 @@
+{
+  "source_commit": "9fea44ad5b3a213a2a3f0ee1de688e2411d3cf0f",
+  "scope": "public standalone synthetic prototype snapshot",
+  "files": [
+    {
+      "path": "buyer-gate/check.py",
+      "git_blob_sha": "bd1daef2fd48cbbf65169b23a4d25a9d1a291334"
+    },
+    {
+      "path": "tests/test_buyer_gate.py",
+      "git_blob_sha": "e587f11466be4d9c7775979564ff7d26fbe839cc"
+    },
+    {
+      "path": "examples/buyer-gate/policy.json",
+      "git_blob_sha": "d1e5bf7206417781ed49af39265d07651869d78d"
+    },
+    {
+      "path": "examples/buyer-gate/deliverables/report.json",
+      "git_blob_sha": "0928cdfbac396c7d9f8c5676065803a6b08ad793"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "272832f169f05c19f540239d7d75f93b393608c4"
+    }
+  ],
+  "new_files": [
+    "README.md",
+    "SOURCE-MANIFEST.json"
+  ],
+  "fresh_package_test_status": "2026-12-26: 18/18 unit tests and 3/3 fictional example checks passed locally; no production or live payment validation",
+  "release_authorized": false
+}
