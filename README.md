@@ -17,6 +17,10 @@ The bundled digest is for the fictional example only. Fresh isolated package che
 
 This is an experimental local comparison tool, not a production security or payment approval system. Buyer identity, authority, agent execution, source freshness, independent provenance and payment verification remain explicitly false. Do not use untrusted files or infer real approval from a passing report.
 
+## Need help integrating it?
+
+This free standalone prototype does not include paid support or a hosted service. Separately, the source project describes a [bounded, human-led integration proposal](https://github.com/aymanaseriai-cell/agent-economy-os-2047/blob/main/docs/STARTER_INTEGRATION_OFFER.md) with an indicative USD $49 scope. It is not a binding offer or payment request. Any service inquiry uses a public GitHub form, so do not include private code, credentials, or customer data.
+
 ## Source and license
 
 Five files are unchanged from the [public source commit](https://github.com/aymanaseriai-cell/agent-economy-os-2047/tree/9fea44ad5b3a213a2a3f0ee1de688e2411d3cf0f). See SOURCE-MANIFEST.json for exact Git blob identifiers. The original MIT license is retained. This standalone snapshot has no private project history or live services.
