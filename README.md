@@ -2,6 +2,20 @@
 
 A small, standalone MIT-licensed Python prototype for checking a buyer-pinned local policy against synthetic deliverable evidence. The policy supports file existence, JSON pointer equality and text containment checks. A local pass is not independent acceptance.
 
+## Download the standalone release
+
+[Download Buyer Gate v0.2.0](https://github.com/aymanaseriai-cell/buyer-gate/releases/download/v0.2.0/buyer-gate-v0.2.0.zip) · [SHA-256 file](https://github.com/aymanaseriai-cell/buyer-gate/releases/download/v0.2.0/buyer-gate-v0.2.0.sha256) · [Release notes](https://github.com/aymanaseriai-cell/buyer-gate/releases/tag/v0.2.0)
+
+Verify the archive before extraction:
+
+```sh
+curl -fLO https://github.com/aymanaseriai-cell/buyer-gate/releases/download/v0.2.0/buyer-gate-v0.2.0.zip
+curl -fLO https://github.com/aymanaseriai-cell/buyer-gate/releases/download/v0.2.0/buyer-gate-v0.2.0.sha256
+sha256sum -c buyer-gate-v0.2.0.sha256
+unzip buyer-gate-v0.2.0.zip
+cd buyer-gate-v0.2.0
+```
+
 ## Run the fictional example
 
 Python 3; no third-party dependencies. Use only trusted local sample files and a new output filename.
