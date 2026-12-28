@@ -19,7 +19,9 @@ This is an experimental local comparison tool, not a production security or paym
 
 ## Need help integrating it?
 
-This free standalone prototype does not include paid support or a hosted service. Separately, the source project describes a [bounded, human-led integration proposal](https://github.com/aymanaseriai-cell/agent-economy-os-2047/blob/main/docs/STARTER_INTEGRATION_OFFER.md) with an indicative USD $49 scope. It is not a binding offer or payment request. Any service inquiry uses a public GitHub form, so do not include private code, credentials, or customer data.
+This free standalone prototype does not include paid support or a hosted service. Separately, the source project describes a [bounded, human-led integration proposal](https://github.com/aymanaseriai-cell/agent-economy-os-2047/blob/main/docs/STARTER_INTEGRATION_OFFER.md) with an indicative USD $49 scope. It is not a binding offer or payment request. The linked starter request form is public, so do not include private code, credentials, or customer data.
+
+Prefer not to post a public GitHub issue? [Open the Buyer Gate preview](https://aserivo.com/buyer-gate/) and choose “Ask a general evaluation question.” Share only a high-level, non-sensitive question; private evidence intake is paused. The preview also describes a distinct indicative $750 CRM workflow pilot, not the $49 starter integration above. An enquiry is free and nonbinding; it does not book work or authorize payment.
 
 ## Source and license
 
